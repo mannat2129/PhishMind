@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MindVector Security Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Welcome Screen -->
+    <div id="welcomeCard" class="card">
+
+        <h1>MindVector</h1>
+
+        <p class="subtitle">
+            Cybersecurity Phishing Vulnerability Assessment
+        </p>
+
+        <p class="description">
+            Discover how vulnerable you are to modern phishing attacks.
+            This assessment analyzes behavioral patterns and detects
+            social engineering risks.
+        </p>
+
+        <div class="info">
+            ⏱ Estimated time: 3 minutes <br>
+            🧠 Questions: 18 <br>
+            🔐 Behavioral risk analysis
+        </div>
+
+        <button id="startBtn">
+            Start Security Assessment
+        </button>
+
+    </div>
+
+
+    <!-- Quiz Screen -->
+    <div id="quizCard" class="card" style="display:none">
+
+        <div class="progressText">
+            Question <span id="qNumber">1</span>/18
+        </div>
+
+        <div class="progressBar">
+            <div id="progressFill"></div>
+        </div>
+
+        <h2 id="questionText"></h2>
+
+        <div class="options">
+
+            <label><input type="radio" name="score" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="score" value="2"> Disagree</label>
+            <label><input type="radio" name="score" value="3"> Neutral</label>
+            <label><input type="radio" name="score" value="4"> Agree</label>
+            <label><input type="radio" name="score" value="5"> Strongly Agree</label>
+
+        </div>
+
+        <button id="nextBtn">Next</button>
+
+    </div>
+
+
+    <!-- Result Screen -->
+    <div id="resultCard" class="card" style="display:none">
+
+        <h2>Your Security Profile</h2>
+
+        <div class="resultItem">
+            <strong>Risk Level:</strong>
+            <span id="riskLevel"></span>
+        </div>
+
+        <div class="resultItem">
+            <strong>Risk Score:</strong>
+            <span id="riskPercent"></span>%
+        </div>
+
+        <div class="resultItem">
+            <strong>Likely Attack Type:</strong>
+            <span id="attackType"></span>
+        </div>
+
+        <div class="resultItem">
+            <strong>Simulated Phishing Scenario:</strong>
+            <p id="simulatedMessage"></p>
+        </div>
+
+        <div class="resultItem">
+            <strong>Security Recommendations:</strong>
+            <ul id="securityAdvice"></ul>
+        </div>
+
+        <button onclick="location.reload()">Restart Assessment</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
